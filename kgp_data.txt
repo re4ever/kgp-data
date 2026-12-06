@@ -1,5 +1,5 @@
-data=261206.1809
-app=00.04.25
+data=261206.1843
+app=00.04.26
 xor=1
 editor=editor/kgp_editor.bin
 editor_ver=2026-11-17 00:48
