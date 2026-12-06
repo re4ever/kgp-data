@@ -1,5 +1,5 @@
-data=261206.1742
-app=00.04.25
+data=261206.1802
+app=00.04.24
 xor=1
 apk=kgp_app.bin
 apk_ver=00.04.25
