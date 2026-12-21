@@ -1,4 +1,4 @@
-data=261221.2246
+data=261221.2304
 app=00.04.50
 xor=1
 apk=kgp_app.bin
